@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Capturas sin usar cuyo nombre identifica cuentas (no publicar)
+assets/img/caso-*
