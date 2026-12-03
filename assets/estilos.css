@@ -126,3 +126,20 @@ footer a{text-decoration:none;font-weight:600;color:var(--texto)}
 .foto-arco .sticker{width:min(380px,78vw);filter:drop-shadow(0 18px 30px rgba(26,26,46,.18));transform:rotate(-2deg)}
 .sobre .foto-sticker img{width:min(420px,100%);margin:0 auto;filter:drop-shadow(0 18px 30px rgba(26,26,46,.18));transform:rotate(2deg)}
 .polaroid img{background:#fff}
+
+/* paquetes */
+.paquetes{align-items:stretch}
+.paquete{display:flex;flex-direction:column}
+.paquete .sub{margin-top:4px;font-size:14px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--morado)}
+.paquete .precio{font-family:Playfair;font-size:34px;font-weight:700;margin:14px 0 6px;color:var(--texto)}
+.paquete .precio small{font-family:Poppins;font-size:14px;font-weight:500;color:var(--gris)}
+.paquete ul{list-style:none;padding:0;margin:8px 0 24px;display:grid;gap:8px;font-size:15px;color:var(--gris)}
+.paquete li{padding-left:24px;position:relative}
+.paquete li:before{content:"✓";position:absolute;left:0;color:var(--naranja);font-weight:700}
+.paquete .boton{margin-top:auto;justify-content:center}
+.paquete.destacado{outline:3px solid var(--naranja)}
+.paquete .cinta{position:absolute;top:-14px;right:22px;background:var(--naranja);color:#fff;font-size:13px;font-weight:600;padding:5px 14px;border-radius:999px}
+.extra{display:flex;gap:18px;align-items:flex-start;margin-top:28px}
+.extra .icono{flex:none}
+.extra a{color:var(--naranja);font-weight:600}
+.pagos{margin-top:28px;text-align:center;color:var(--gris);font-size:15px;max-width:760px;margin-left:auto;margin-right:auto}
